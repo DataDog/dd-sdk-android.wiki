@@ -1,0 +1,2 @@
+
+> object [Companion](ImageWireframeHelper.Companion)
