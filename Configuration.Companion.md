@@ -1,0 +1,2 @@
+
+> object [Companion](Configuration.Companion)
